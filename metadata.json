@@ -1,0 +1,6 @@
+{
+  "name": "VoiceOS",
+  "description": "Enterprise-grade AI Voice Agent management dashboard with real-time metrics, call logs, and lead directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
